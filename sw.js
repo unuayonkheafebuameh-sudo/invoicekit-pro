@@ -4,7 +4,7 @@ const PAGES = ['index', 'dashboard', 'invoices', 'customers', 'products', 'expen
 const FILES = [
   ...PAGES.map(p => p + '.html'),
   ...['base', 'layout', 'components', 'forms', 'public'].map(f => `assets/css/${f}.css`),
-  ...['storage', 'app', 'dashboard', 'invoices', 'customers', 'list', 'reports', 'settings', 'config', 'auth'].map(f => `assets/js/${f}.js`)
+  ...['storage', 'app', 'dashboard', 'invoices', 'customers', 'list', 'reports', 'settings', 'config', 'auth', 'db', 'receipt'].map(f => `assets/js/${f}.js`)
 ];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES))));
 self.addEventListener('fetch', e => {
