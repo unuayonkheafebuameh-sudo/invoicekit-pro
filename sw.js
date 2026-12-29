@@ -1,5 +1,5 @@
 // Network first, saved copy when offline
-const CACHE = 'invoicekit-v1';
+const CACHE = 'invoicekit-v2';
 const PAGES = ['index', 'dashboard', 'invoices', 'customers', 'products', 'expenses', 'reports', 'settings', 'login', 'register'];
 const FILES = [
   ...PAGES.map(p => p + '.html'),
