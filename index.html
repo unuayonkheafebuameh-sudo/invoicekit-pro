@@ -3,28 +3,75 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Invoicing and expenses for small businesses | InvoiceKit Pro</title>
-<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<title>InvoiceKit Pro | Invoicing and expenses for small businesses</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/base.css">
 <link rel="stylesheet" href="assets/css/components.css">
-<link rel="stylesheet" href="assets/css/forms.css">
 <link rel="stylesheet" href="assets/css/public.css">
 </head>
 <body>
-<header class="nav"><strong>InvoiceKit Pro</strong><span><a class="btn" href="login.html">Log in</a> <a class="btn btn-primary" href="register.html">Sign up</a></span></header>
+<header class="nav">
+  <strong class="logo">InvoiceKit <span>Pro</span></strong>
+  <nav><a href="#features">Features</a><a href="#steps">How it works</a><a href="#faq">FAQs</a></nav>
+  <div><a href="login.html">Log in</a><a class="btn btn-primary" href="register.html">Get started</a></div>
+</header>
+
 <main>
 <section class="hero">
-<h1>Know who has paid you and who hasn’t</h1>
-<p>Create invoices, record payments and track expenses in naira, from one place.</p>
-<a class="btn btn-primary" href="register.html">Create an account</a> <a class="btn" href="dashboard.html">Try the demo</a>
+  <div>
+    <h1>Get paid.<br>Stay organised.</h1>
+    <p>Send professional invoices, track who owes you and see where your money goes, all in one place.</p>
+    <a class="btn btn-primary big" href="register.html">Create your account</a>
+  </div>
+  <div class="preview" aria-label="Example figures">
+    <div class="card"><small>Example: payments received</small><b>₦850,000</b></div>
+    <div class="card"><small>Income and expenses</small>
+      <div class="graph"><i style="height:40%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:70%"></i><i style="height:64%"></i><i style="height:92%"></i></div>
+    </div>
+    <div class="card"><small>INV-0012</small><b>Paid ✓</b></div>
+  </div>
 </section>
-<section class="features">
-<div><h2>Invoices</h2><p>Automatic totals and tax, with print and PDF.</p></div>
-<div><h2>Payments</h2><p>Record part or full payments and see overdue balances.</p></div>
-<div><h2>Expenses and reports</h2><p>See profit and cash flow for any date range.</p></div>
-<div><h2>Works offline</h2><p>Keep working when your internet drops.</p></div>
+
+<section id="features" class="section">
+  <h2>Everything your business needs to bill</h2>
+  <div class="grid">
+    <article class="tile orange"><small>INVOICING</small><h3>Invoices with totals and VAT worked out for you</h3></article>
+    <article class="tile soft"><small>PAYMENTS</small><h3>Record part payments and spot overdue balances</h3></article>
+    <article class="tile dark"><small>RECEIPTS</small><h3>Receipts that carry your business name and logo</h3></article>
+    <article class="tile soft"><small>EXPENSES</small><h3>Keep every business expense in one place</h3></article>
+    <article class="tile dark"><small>REPORTS</small><h3>See profit and cash flow for any period</h3></article>
+    <article class="tile orange"><small>CUSTOMERS</small><h3>Know each customer’s invoice history</h3></article>
+  </div>
+</section>
+
+<section id="steps" class="section tint">
+  <h2>Start in three steps</h2>
+  <ol class="grid">
+    <li><h3>Set up your business</h3><p>Add your name, logo and contact details.</p></li>
+    <li><h3>Send an invoice</h3><p>Pick a customer, add items and save it as a PDF.</p></li>
+    <li><h3>Record the payment</h3><p>Download a receipt and watch your dashboard update.</p></li>
+  </ol>
+</section>
+
+<section id="faq" class="section faq">
+  <h2>FAQs</h2>
+  <details><summary>Who is InvoiceKit Pro for?</summary><p>Small businesses, freelancers, agencies and consultants.</p></details>
+  <details><summary>Can I use it on my phone?</summary><p>Yes, it works in your phone’s browser.</p></details>
+  <details><summary>Does it work offline?</summary><p>You can view pages and records you have already loaded. Saving changes needs internet.</p></details>
+  <details><summary>Can other businesses see my records?</summary><p>Each account can only access its own records.</p></details>
+</section>
+
+<section class="cta">
+  <h2>Ready to send your first invoice?</h2>
+  <a class="btn big" href="register.html">Get started</a>
 </section>
 </main>
+
+<footer class="footer">
+  <strong class="logo">InvoiceKit <span>Pro</span></strong>
+  <p><a href="#features">Features</a><a href="#faq">FAQs</a><a href="login.html">Log in</a><a href="register.html">Sign up</a></p>
+  <small>© 2026 InvoiceKit Pro</small>
+</footer>
 <script>if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');</script>
 </body>
 </html>
