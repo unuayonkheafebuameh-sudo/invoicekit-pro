@@ -1,0 +1,18 @@
+:root {
+  --orange: #e8650d;
+  --orange-dark: #b84a05;
+  --orange-soft: #fff0e3;
+  --ink: #2a1c13;
+  --muted: #73655b;
+  --line: #e8e2dd;
+  --bg: #f8f6f4;
+  --white: #ffffff;
+  --green: #1d7a4c;
+  --red: #b3261e;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Figtree, system-ui, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.5; }
+h1 { font-size: 1.4rem; }
+h2 { font-size: 1.05rem; margin-bottom: 12px; }
+a { color: inherit; text-decoration: none; }
+:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }

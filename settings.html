@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Settings | InvoiceKit Pro</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/forms.css">
+</head>
+<body data-page="settings">
+<aside id="sidebar" class="sidebar"></aside>
+<div class="main">
+<header class="topbar"><button id="menu-btn" class="btn menu-btn">Menu</button><h1>Settings</h1></header>
+<main class="content">
+<section class="panel">
+  <h2>Account information</h2>
+  <p>Email: <strong id="account-email">Loading…</strong></p>
+  <p>Member since: <strong id="account-date">…</strong></p>
+  <p style="margin-top:12px">
+    <a class="btn" href="reset-password.html">Change password</a>
+    <button type="button" id="logout" class="btn btn-primary">Log out</button>
+  </p>
+</section>
+<section class="panel">
+<h2>Business settings</h2><main class="content"><section class="panel">
+<form id="form">
+<label>Business name <input name="name" data-setting></label>
+<label>Email <input name="email" type="email" data-setting></label>
+<label>Phone <input name="phone" data-setting></label>
+<label>Address <textarea name="address" data-setting></textarea></label>
+<label>Currency <select name="currency" data-setting><option>NGN</option><option>USD</option><option>GBP</option><option>EUR</option></select></label>
+<label>VAT <select name="tax" data-setting>
+  <option value="0">My business does not charge VAT</option>
+  <option value="7.5">My business charges VAT (7.5%)</option>
+</select></label>
+<label>Logo (image under 200 KB) <input id="logo" type="file" accept="image/*"></label>
+<p id="message" role="status"></p>
+<button class="btn btn-primary">Save settings</button>
+</form>
+</section></main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/db.js"></script>
+<script src="assets/js/storage.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/settings.js"></script>
+</body>
+</html>

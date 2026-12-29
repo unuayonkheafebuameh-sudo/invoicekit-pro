@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | InvoiceKit Pro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body data-page="dashboard">
+  <aside id="sidebar" class="sidebar"></aside>
+
+  <div class="main">
+    <header class="topbar">
+      <button id="menu-btn" class="btn menu-btn" aria-label="Open menu">Menu</button>
+      <h1>Dashboard</h1>
+      <div class="actions">
+<button id="sample-btn" class="btn btn-primary" hidden>Load sample data</button>
+        
+      </div>
+    </header>
+
+    <main class="content">
+      <section id="stats" class="stats"></section>
+
+      <section class="panel">
+        <h2>Invoiced and expenses, last 6 months</h2>
+        <p class="legend"><span class="key key-in"></span>Invoiced <span class="key key-out"></span>Expenses</p>
+        <div id="chart" class="chart"></div>
+      </section>
+
+      <section class="panel">
+        <h2>Recent transactions</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Date</th><th>Details</th><th>Status</th><th class="num">Amount</th></tr></thead>
+            <tbody id="recent"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/db.js"></script>
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reports | InvoiceKit Pro</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/forms.css">
+</head>
+<body data-page="reports">
+<aside id="sidebar" class="sidebar"></aside>
+<div class="main">
+<header class="topbar"><button id="menu-btn" class="btn menu-btn">Menu</button><h1>Reports</h1></header>
+<main class="content"><section class="panel">
+<label>From <input id="from" type="date"></label>
+<label>To <input id="to" type="date"></label>
+<div class="table-wrap"><table id="report"></table></div>
+<p><button id="export" class="btn btn-primary">Export CSV</button></p>
+</section></main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/db.js"></script>
+<script src="assets/js/storage.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/reports.js"></script>
+</body>
+</html>

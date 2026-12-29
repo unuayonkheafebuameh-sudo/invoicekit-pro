@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoices | InvoiceKit Pro</title>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/base.css">
+<link rel="stylesheet" href="assets/css/layout.css">
+<link rel="stylesheet" href="assets/css/components.css">
+<link rel="stylesheet" href="assets/css/forms.css">
+</head>
+<body data-page="invoices">
+<aside id="sidebar" class="sidebar"></aside>
+<div class="main">
+<header class="topbar">
+<button id="menu-btn" class="btn menu-btn">Menu</button>
+<h1>Invoices</h1>
+<div class="actions"><button id="add-btn" class="btn btn-primary">New invoice</button></div>
+</header>
+<main class="content"><section class="panel"><div class="table-wrap"><table>
+<thead><tr><th>Number</th><th>Customer</th><th>Due</th><th>Status</th><th class="num">Total</th><th class="num">Balance</th><th>Actions</th></tr></thead>
+<tbody id="rows"></tbody>
+</table></div></section></main>
+</div>
+<dialog id="dialog"><form id="form">
+<h2>Invoices details</h2>
+<label>Customer <select name="customer" required></select></label>
+<label>Invoice date <input name="date" type="date" required></label>
+<label>Due date <input name="due" type="date" required></label>
+<label>Add a saved item <select id="product"></select></label>
+<div id="lines"></div>
+<button type="button" id="add-line" class="btn">Add line</button>
+<label>VAT <select name="tax">
+  <option value="7.5">VAT 7.5%</option>
+  <option value="0">No VAT (exempt or zero-rated)</option>
+</select></label>
+<label>Status <select name="status"><option value="sent">Sent</option><option value="draft">Draft</option></select></label>
+<p><strong id="total"></strong></p>
+<p id="error" class="error" role="alert"></p>
+<div class="dialog-actions"><button type="button" id="cancel" class="btn">Cancel</button><button class="btn btn-primary">Save</button></div>
+</form></dialog>
+<div id="print"></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="assets/js/config.js"></script>
+<script src="assets/js/db.js"></script>
+<script src="assets/js/storage.js"></script>
+<script src="assets/js/app.js"></script>
+<script src="assets/js/invoices.js"></script>
+<script src="assets/js/receipt.js"></script>
+</body>
+</html>
